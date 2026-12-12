@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== SEO TAGS ===== -->
+<title>Adarsh Gupta | Web Developer Portfolio - IGNTU Amarkantak</title>
+<meta name="description" content="Adarsh Gupta - B.Voc Software Development student at IGNTU Amarkantak. Web developer portfolio with projects, skills and contact details.">
+<meta name="author" content="Adarsh Gupta">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aapkausername.github.io/adarsh-portfolio/">
+
+<!-- Social media preview -->
+<meta property="og:title" content="Adarsh Gupta - Web Developer Portfolio">
+<meta property="og:description" content="B.Voc Software Development student at IGNTU Amarkantak.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aapkausername.github.io/adarsh-portfolio/">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== LANDING PAGE ===== -->
+<div id="landing"><div class="wrap">
+  <small id="greet"></small>
+  <h1 id="lName">Adarsh Gupta</h1>
+  <div class="role"><span id="typed" class="cursor"></span></div>
+  <button class="btn" id="enter">View my portfolio</button>
+</div></div>
+
+<!-- ===== MAIN SITE ===== -->
+<div id="site" style="display:none">
+<header><div class="wrap bar">
+  <a class="logo" href="#home" id="logo">Adarsh Gupta</a>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    <button class="icon" id="theme" aria-label="Switch light or dark theme">Dark</button>
+  </nav>
+  <button class="icon" id="menuBtn" aria-label="Open menu">&#9776;</button>
+</div></header>
+
+<!-- HOME -->
+<section class="page" id="home" style="padding:0">
+  <div class="hero"><div class="wrap">
+    <div>
+      <h1 id="hHead"></h1>
+      <p id="hText"></p>
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn alt" href="#contact" style="margin-left:8px">Hire me</a>
+    </div>
+    <div class="photo" id="initial" role="img" aria-label="Profile placeholder"></div>
+  </div></div>
+  <div class="wrap">
+    <div class="nums">
+      <div class="card"><b>6+</b>Projects built</div>
+      <div class="card"><b>3</b>Certificates</div>
+      <div class="card"><b>2 yrs</b>Learning web dev</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="about"><div class="wrap">
+  <h2>About me</h2><p class="sub">A short introduction.</p>
+  <div class="two">
+    <p id="bio"></p>
+    <div class="card"><h3>Education</h3><p style="margin-top:8px" id="edu"></p>
+      <h3 style="margin-top:18px">Interests</h3><p style="margin-top:8px">Web design, problem solving, cricket and photography.</p></div>
+  </div>
+</div></section>
+
+<!-- SKILLS -->
+<section class="page" id="skills"><div class="wrap">
+  <h2>Skills</h2><p class="sub">What I work with, rated by how comfortable I am.</p>
+  <div class="two" id="skillBox"></div>
+</div></section>
+
+<!-- PROJECTS -->
+<section class="page" id="projects"><div class="wrap">
+  <h2>Projects</h2><p class="sub">Pick a category to filter.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="projGrid"></div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="page" id="contact"><div class="wrap">
+  <h2>Contact me</h2><p class="sub">Send a message and I will reply by email.</p>
+  <div class="two">
+    <form id="cForm" novalidate>
+      <label for="cn">Name</label><input id="cn"><div class="err" id="e1"></div>
+      <label for="ce">Email</label><input id="ce" type="email"><div class="err" id="e2"></div>
+      <label for="cm">Message</label><textarea id="cm" rows="4"></textarea><div class="err" id="e3"></div>
+      <button class="btn" type="submit">Send message</button>
+      <div class="ok" id="cok">Thank you! Your message has been saved.</div>
+    </form>
+    <div class="card"><h3>Details</h3><p style="margin-top:8px" id="cInfo"></p></div>
+  </div>
+</div></section>
+
+<footer id="foot"></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

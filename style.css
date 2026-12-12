@@ -1,0 +1,99 @@
+/* ===== 1. DESIGN TOKENS: BLACK + GOLD ===== */
+/* Light theme: ivory page, black header, gold accents */
+:root{
+  --bg:#faf7ef;--card:#ffffff;--ink:#1a1a1a;--muted:#6b6450;--line:#e6dcc0;
+  --accent:#9a7400;--accent2:#d4af37;--onaccent:#ffffff;
+  --hero:#0b0b0b;--heroink:#f5e9c2;--soft:#c9bd96;
+}
+/* Dark theme: full black page, gold accents */
+[data-theme="dark"]{
+  --bg:#0b0b0b;--card:#151515;--ink:#f2ead3;--muted:#a89f84;--line:#2e2a1c;
+  --accent:#d4af37;--accent2:#f0d77b;--onaccent:#0b0b0b;
+  --hero:#000000;--heroink:#f5e9c2;--soft:#c9bd96;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Verdana,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;transition:background .3s,color .3s}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}
+
+/* ===== 2. LANDING PAGE ===== */
+#landing{min-height:100vh;background:radial-gradient(circle at 80% 20%,#2a2208 0,#000 55%);color:var(--heroink);display:flex;align-items:center;padding:30px}
+#landing .wrap{width:100%}
+#landing small{color:var(--accent2);font-size:1.05rem;display:block;margin-bottom:12px;min-height:1.6em}
+#landing h1{font-size:clamp(2.8rem,10vw,6.5rem);letter-spacing:-2px;color:#d4af37}
+#landing .role{font-size:clamp(1.1rem,3vw,1.6rem);color:var(--soft);margin:14px 0 30px;min-height:2em}
+.cursor{border-right:3px solid #d4af37;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{border-color:transparent}}
+
+/* ===== 3. NAVBAR ===== */
+header{background:#000;color:var(--heroink);position:sticky;top:0;z-index:10;border-bottom:2px solid #d4af37}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:bold;color:#d4af37;text-decoration:none}
+nav{display:flex;gap:4px;align-items:center}
+nav a{color:var(--heroink);text-decoration:none;padding:8px 12px;border-radius:6px;font-size:.95rem}
+nav a:hover,nav a.on{background:#d4af37;color:#000}
+.icon{background:none;border:1px solid #d4af37;color:#d4af37;border-radius:6px;padding:5px 11px;cursor:pointer;font-size:1rem}
+.icon:hover{background:#d4af37;color:#000}
+#menuBtn{display:none}
+
+/* ===== 4. COMMON ===== */
+.btn{display:inline-block;background:linear-gradient(135deg,#f0d77b,#d4af37);color:#000;border:0;padding:12px 26px;border-radius:6px;font-weight:bold;font-size:1rem;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:transparent;border:2px solid #d4af37;color:#d4af37}
+.btn.alt:hover{background:#d4af37;color:#000}
+section.page{display:none;padding:56px 0 80px}
+section.page.show{display:block}
+h2{font-size:2.2rem;margin-bottom:6px;color:var(--accent)}
+.sub{color:var(--muted);margin-bottom:30px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+
+/* ===== 5. HOME ===== */
+.hero{background:radial-gradient(circle at 85% 30%,#2a2208 0,#000 60%);color:var(--heroink);padding:70px 0}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem);margin-bottom:16px;color:#f5e9c2}
+.hero p{color:var(--soft);margin-bottom:26px;max-width:52ch}
+.photo{width:100%;max-width:300px;aspect-ratio:1;margin:auto;border-radius:50%;background:linear-gradient(135deg,#f0d77b,#b8902a);display:grid;place-items:center;font-family:Georgia,serif;font-size:5rem;color:#000;border:6px solid #d4af3744;box-shadow:0 0 40px #d4af3733}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-34px;position:relative}
+.nums .card{text-align:center;border-color:#d4af37}
+.nums b{display:block;font-family:Georgia,serif;font-size:2rem;color:var(--accent)}
+
+/* ===== 6. SKILLS ===== */
+.skill{margin-bottom:18px}
+.skill .top{display:flex;justify-content:space-between;font-weight:600;margin-bottom:5px}
+.track{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#b8902a,#f0d77b);border-radius:6px;transition:width 1s ease}
+
+/* ===== 7. PROJECTS ===== */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:8px 16px;border-radius:20px;cursor:pointer;font-family:inherit}
+.filters button:hover{border-color:var(--accent)}
+.filters button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.proj h3{margin-bottom:6px}
+.proj .chips{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.78rem;border:1px solid var(--accent);border-radius:12px;padding:2px 10px;color:var(--accent)}
+.thumb{height:110px;border-radius:8px;margin-bottom:14px;background:linear-gradient(135deg,#1a1a1a,#d4af37)!important}
+
+/* ===== 8. CONTACT ===== */
+form{max-width:560px}
+label{display:block;margin:12px 0 4px;font-weight:600}
+input,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font:inherit;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus{border-color:#d4af37;outline:none;box-shadow:0 0 0 3px #d4af3744}
+.err{color:#e5484d;font-size:.85rem;min-height:1.2em}
+.ok{background:#2a2208;color:#f0d77b;border:1px solid #d4af37;padding:10px;border-radius:6px;margin-top:14px;display:none}
+footer{background:#000;color:var(--soft);text-align:center;padding:24px;font-size:.9rem;border-top:2px solid #d4af37}
+
+/* ===== 9. RESPONSIVE DESIGN ===== */
+@media(max-width:800px){
+  #menuBtn{display:block}
+  nav{display:none;position:absolute;top:60px;left:0;right:0;background:#000;border-bottom:2px solid #d4af37;flex-direction:column;align-items:stretch;padding:10px 20px 16px}
+  nav.open{display:flex}
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr;margin-top:20px}
+  .photo{max-width:200px;font-size:3.5rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
